@@ -12,16 +12,49 @@
 </p>
 
 <p align="center">
+  <a href="#configuration">Configuration</a> ·
   <a href="#install">Install</a> ·
   <a href="https://github.com/krate-apps/fleet">Fleet</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket">Official bucket</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket/blob/main/extensions.md">All extensions</a> ·
   <a href="https://github.com/krate-apps/fleet/blob/main/docs/developer/create-extension.md">Create an extension</a>
+
 </p>
 
 ---
 
 <p align="center"><code>org.fleet.ratio</code> · official Fleet extension · SDK worker package</p>
+
+
+<!-- fleet-config:start -->
+## Configuration
+
+Turn this extension **on/off** with **Extensions → Activate / Deactivate**. There is no separate Enabled checkbox in settings; Apply only saves options. After a Fleet host upgrade, use **Reload workers** if RPC returns `extension worker not active`.
+
+### Parameters
+
+#### Ratio group
+
+Adjust Ratio group — essentials first, extras under More options.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| Label name (matches torrent label) (`name`) | text | yes | Placeholder: `account-name` |
+| Min ratio (e.g. 1.0) (`minRatio`) | number | no | — |
+| Max ratio (0=ignore if seed-time set) (`maxRatio`) | number | no | — |
+| Min uploaded bytes before ratio action (0=ignore) (`minUploadBytes`) | number | no | — |
+| Max seed seconds (0=disabled) (`maxSeedSeconds`) | number | no | — |
+| Action (stop\|pause\|erase) (`action`) | text | yes | — |
+| Auto-evaluate interval seconds (min 15) (`intervalSec`) | number | no | How often the worker wakes up. Placeholder: `60` Advanced (under More options). |
+
+### Actions
+
+| Action | Notes |
+| --- | --- |
+| Evaluate now | Primary; Target: `global` |
+| Preview (dry-run) | Target: `global` |
+
+<!-- fleet-config:end -->
 
 ## Install
 
