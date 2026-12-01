@@ -1,87 +1,87 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.ratio",
   "pages": [
     {
       "id": "groups",
-      "title": "Ratio Groups",
+      "title": "pages.groups.title",
       "route": "/ext/org.fleet.ratio/groups"
     }
   ],
   "actions": [
     {
       "id": "evaluate-now",
-      "label": "Evaluate now",
+      "label": "actions.evaluate-now.label",
       "target": "global",
       "primary": true
     },
     {
       "id": "preview",
-      "label": "Preview (dry-run)",
+      "label": "actions.preview.label",
       "target": "global"
     }
   ],
   "panels": [
     {
       "id": "ratio-settings",
-      "title": "Ratio",
+      "title": "panels.ratio-settings.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "ratio-group",
-      "title": "Ratio group",
+      "title": "forms.ratio-group.title",
       "fields": [
         {
           "name": "name",
-          "label": "Label name (matches torrent label)",
+          "label": "forms.ratio-group.fields.name.label",
           "kind": "text",
           "required": true,
-          "placeholder": "account-name"
+          "placeholder": "forms.ratio-group.fields.name.placeholder"
         },
         {
           "name": "minRatio",
-          "label": "Min ratio (e.g. 1.0)",
+          "label": "forms.ratio-group.fields.minRatio.label",
           "kind": "number"
         },
         {
           "name": "maxRatio",
-          "label": "Max ratio (0=ignore if seed-time set)",
+          "label": "forms.ratio-group.fields.maxRatio.label",
           "kind": "number"
         },
         {
           "name": "minUploadBytes",
-          "label": "Min uploaded bytes before ratio action (0=ignore)",
+          "label": "forms.ratio-group.fields.minUploadBytes.label",
           "kind": "number"
         },
         {
           "name": "maxSeedSeconds",
-          "label": "Max seed seconds (0=disabled)",
+          "label": "forms.ratio-group.fields.maxSeedSeconds.label",
           "kind": "number"
         },
         {
           "name": "action",
-          "label": "Action (stop|pause|erase)",
+          "label": "forms.ratio-group.fields.action.label",
           "kind": "text",
           "required": true
         },
         {
           "name": "intervalSec",
-          "label": "Auto-evaluate interval seconds (min 15)",
+          "label": "forms.ratio-group.fields.intervalSec.label",
           "kind": "number",
-          "help": "How often the worker wakes up.",
-          "placeholder": "60",
+          "help": "forms.ratio-group.fields.intervalSec.help",
+          "placeholder": "forms.ratio-group.fields.intervalSec.placeholder",
           "advanced": true
         },
         {
           "name": "enabled",
-          "label": "Group + extension enabled",
+          "label": "forms.ratio-group.fields.enabled.label",
           "kind": "boolean",
-          "help": "Master switch for this worker."
+          "help": "forms.ratio-group.fields.enabled.help"
         }
       ],
-      "description": "Adjust Ratio group — essentials first, extras under More options."
+      "description": "forms.ratio-group.description"
     }
   ]
 }

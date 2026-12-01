@@ -1,0 +1,20 @@
+{
+  "actions.evaluate-now.label": "Évaluer maintenant",
+  "actions.preview.label": "Aperçu (simulation)",
+  "forms.ratio-group.description": "Adjust Ratio group — essentials first, extras under Plus d’options.",
+  "forms.ratio-group.fields.action.label": "Action (stop|pause|erase)",
+  "forms.ratio-group.fields.enabled.help": "Interrupteur principal de ce worker.",
+  "forms.ratio-group.fields.enabled.label": "Group + extension activé",
+  "forms.ratio-group.fields.intervalSec.help": "Fréquence de réveil du worker.",
+  "forms.ratio-group.fields.intervalSec.label": "Auto-evaluate intervalle secondes (min 15)",
+  "forms.ratio-group.fields.intervalSec.placeholder": "60",
+  "forms.ratio-group.fields.maxRatio.label": "Ratio max (0=ignorer si durée de seed définie)",
+  "forms.ratio-group.fields.maxSeedSeconds.label": "Max seed secondes (0=désactivé)",
+  "forms.ratio-group.fields.minRatio.label": "Ratio min (ex. 1,0)",
+  "forms.ratio-group.fields.minUploadBytes.label": "Octets uploadés min avant action de ratio (0=ignorer)",
+  "forms.ratio-group.fields.name.label": "Étiquette name (matches torrent label)",
+  "forms.ratio-group.fields.name.placeholder": "account-name",
+  "forms.ratio-group.title": "Groupe de ratio",
+  "pages.groups.title": "Groupes de ratio",
+  "panels.ratio-settings.title": "Ratio"
+}
